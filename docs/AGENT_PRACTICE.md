@@ -1,10 +1,12 @@
 # Codex로 브레이크 패드 분석하기
 
+Codex가 처음이라면 [10분 입문 튜토리얼](CODEX_QUICKSTART.md)에서 첫 요청을 보내고 결과를 저장한 뒤 시작하세요.
+
 같은 CSV와 같은 분할로 직접 계산한 숫자가 AI가 만든 보고서에서도 재현되는지 확인합니다. 한 단계씩 확인하는 방법과 문서를 먼저 설계해 일괄 실행하는 방법을 실습합니다.
 
-수업용 Codex에서 저장소 폴더를 작업 폴더로 여세요. 학생이 얻은 숫자는 [4–7 실습](../Practice/4_brake_pad_eda.ipynb)과 [보고서 양식](REPORT_TEMPLATE.md)을 기준으로 확인합니다.
+수업용 Codex에서 저장소 폴더를 작업 폴더로 여세요. 학생이 얻은 숫자는 [4번부터 시작하는 브레이크 패드 실습](../Practice/4_brake_pad_eda.ipynb)과 [보고서 양식](REPORT_TEMPLATE.md)을 기준으로 확인합니다.
 
-[실제 Codex 실행 예제](../codex-run-example/)를 열면 앞서 보낸 요청, 생성 코드, 계산 결과와 검산을 순서대로 볼 수 있습니다.
+[브레이크 패드 입문 노트북](../codex-run-example/1_codex_brake_pad_walkthrough.ipynb)에서 계산 결과와 그래프를 먼저 확인할 수 있습니다. [실제 실행 기록](../codex-run-example/)에는 당시 요청, 응답과 생성 파일이 있습니다.
 
 ## A. 한 단계씩 요청하기
 
