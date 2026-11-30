@@ -1,5 +1,11 @@
-# 추가 프로젝트 · 의류 공장 생산성
+# 추가 제조 데이터 프로젝트
 
-[실습 노트북](1_garment_productivity_project.ipynb)을 열고 같은 폴더의 [CSV](garment_productivity.csv)를 사용하세요.
+| 자료 | CSV | Jupyter 노트북 |
+| --- | --- | --- |
+| 의류 공장 생산성 | [데이터](garment_productivity.csv) | [Codex 실습](1_garment_productivity_project.ipynb) |
+| 제조 설비 고장 | [데이터](ai4i_predictive_maintenance.csv) | [데이터 설명](2_predictive_maintenance_data.ipynb) |
+| 철강 공장 전력 사용량 | [데이터](steel_industry_energy.csv) | [데이터 설명](3_steel_industry_energy_data.ipynb) |
 
-데이터 출처는 [Productivity Prediction of Garment Employees (2020), UCI Machine Learning Repository](https://doi.org/10.24432/C51S6D)입니다. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)으로 배포됩니다. 원본 `garments_worker_productivity.csv`의 파일명만 바꿨으며 데이터는 그대로입니다.
+CSV는 UCI Machine Learning Repository 원본에서 파일명만 바꿨습니다. 모두 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)이며 개별 출처는 각 노트북에 있습니다.
+
+[의류 생산성 원본](https://doi.org/10.24432/C51S6D) · [설비 고장 원본](https://doi.org/10.24432/C5HS5C) · [철강 전력 원본](https://doi.org/10.24432/C52G8C)
