@@ -4,7 +4,7 @@
 
 1. GitHub에서 **Code → Download ZIP**을 누르고 압축을 풉니다.
 2. [Python 첫 실습](Practice/1_python_basics.ipynb)을 JupyterLab 또는 VS Code에서 엽니다. 수업용 Python 커널을 선택하고 **Shift+Enter**로 위에서부터 실행하세요.
-3. Codex 실습은 [10분 시작 안내](docs/CODEX_QUICKSTART.md)에서 시작합니다.
+3. [Codex 10분 실습](docs/CODEX_QUICKSTART.md)에서 CSV를 열고 주행거리별 마모량을 채팅으로 비교합니다.
 
 ## 실습 목록
 
