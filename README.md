@@ -2,7 +2,13 @@
 
 두께 데이터로 제품 판정과 공정 변화를 확인한 뒤, 브레이크 패드 마모량을 분석합니다. 실습에서는 코드를 실행하고 결과를 예상해 본 뒤, 직접 작성한 코드의 출력을 해설과 비교합니다.
 
-## 첫 실습 시작
+## Codex가 처음이라면
+
+1. [10분 입문 튜토리얼](docs/CODEX_QUICKSTART.md)에서 실습 폴더를 열고, 첫 요청을 복사해 결과를 파일로 저장합니다.
+2. [브레이크 패드 입문 노트북](codex-run-example/1_codex_brake_pad_walkthrough.ipynb)을 위에서부터 실행합니다. Codex가 답한 행 수와 결측 수를 직접 확인하고, 회귀선과 교점의 의미를 읽습니다.
+3. [단계별 Codex 분석](docs/AGENT_PRACTICE.md)은 브레이크 패드 실습 4–7을 진행한 뒤 이어서 해보세요.
+
+## Python 첫 실습 시작
 
 1. 저장소에서 **Code → Download ZIP**을 누르고 압축을 풉니다. JupyterLab에서는 저장소 전체를, VS Code에서는 실행할 노트북이 있는 폴더(예: `Practice`)를 엽니다.
 2. [1. Python으로 합격 판정하기](Practice/1_python_basics.ipynb)를 열고 수업용 Python 커널을 선택합니다. 첫 코드 셀에서 **Shift+Enter**를 누릅니다.
@@ -15,8 +21,8 @@
 | [Practice](Practice/) | 예제를 실행하고 TODO 셀 채우기 |
 | [Solution](Solution/) | 같은 번호의 예시 코드, 숫자, 표와 그림 확인하기 |
 | [data](data/) | 브레이크 패드 분석에 사용할 합성 CSV 열기 |
-| [docs](docs/) | Codex 요청 예시, 보고서 양식, 강의 진행표 열기 |
-| [codex-run-example](codex-run-example/) | 실제 Codex 프롬프트와 응답, Python 실행값, 검산 과정 보기 |
+| [docs](docs/) | Codex 입문, 단계별 분석 요청, 보고서 양식과 강의 진행표 열기 |
+| [codex-run-example](codex-run-example/) | 입문 노트북에서 실행하고 실제 Codex 요청·응답 기록 찾아보기 |
 
 ## 실습 순서
 
@@ -38,12 +44,11 @@ GitHub에서는 파일을 클릭하면 문서가 읽기 화면으로 열립니�
 
 | 열 문서 | 언제 열고 어떻게 쓰나요? | 짧은 예시 |
 | --- | --- | --- |
-| [AGENT_PRACTICE.md](docs/AGENT_PRACTICE.md) | 4–7을 실행한 뒤 공통 조건과 1단계 요청을 Codex에 붙여 넣습니다. | “`data/brake_pad_wear.csv`의 행 수와 결측 수를 확인해 주세요.” 결과의 **130행, 결측 0**을 4 출력과 대조합니다. |
+| [CODEX_QUICKSTART.md](docs/CODEX_QUICKSTART.md) | Codex가 처음이라면 실습 폴더를 열고 첫 요청과 후속 요청을 보냅니다. | CSV의 **130행, 빈칸 0개**를 확인하고 짧은 메모로 저장합니다. |
+| [AGENT_PRACTICE.md](docs/AGENT_PRACTICE.md) | 4–7을 실행한 뒤 공통 조건과 1단계 요청을 Codex에 붙여 넣습니다. | 행 수와 주행거리 범위를 4의 출력과 대조합니다. |
 | [REPORT_TEMPLATE.md](docs/REPORT_TEMPLATE.md) | 보고서를 작성할 때 내용을 복사한 뒤 빈칸을 자신의 출력값으로 채웁니다. | “Test RMSE 약 **0.502 mm**, 7.0 mm 평균 교점 약 **38,889 km**. 관측 상한 **29,910 km** 밖의 추정이다.” |
 | [INSTRUCTOR.md](docs/INSTRUCTOR.md) | 강의 전 시간표를 잡고 실습 중 주요 숫자를 대조합니다. | 예를 들어 3에 25분을 배정하고, **66번 샷**의 관리도 신호와 제품 규격 충족 여부를 묻습니다. |
 | [Solution/README.md](Solution/README.md) | 직접 시도한 번호의 풀이와 출력을 찾습니다. | **01B**를 풀고 1 해설의 `[4, 6]`과 비교합니다. |
-
-[실제 Codex 실행 노트북](codex-run-example/1_codex_brake_pad_walkthrough.ipynb)에는 프롬프트를 보낸 시점부터 결과를 확인하는 방법까지 저장되어 있습니다.
 
 ## 브레이크 패드 입력 데이터
 
