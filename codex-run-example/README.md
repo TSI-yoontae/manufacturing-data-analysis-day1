@@ -2,7 +2,7 @@
 
 브레이크 패드 합성 데이터의 분석을 Codex CLI에 두 번 요청했습니다. 첫 응답에서 받은 코드를 Python으로 실행하고, 그 결과를 후속 프롬프트에 넣었습니다. 노트북에 **실제 프롬프트 → 코드 실행 → 그래프와 수치 → Codex 해석 → 독립 검산**이 저장되어 있습니다.
 
-[결과가 저장된 Jupyter 노트북 열기](codex_brake_pad_walkthrough.ipynb)
+[결과가 저장된 Jupyter 노트북 열기](1_codex_brake_pad_walkthrough.ipynb)
 
 | 파일 | 볼 수 있는 내용 |
 | --- | --- |
