@@ -1,8 +1,12 @@
-# 실제 Codex 실행 예제
+# Codex로 브레이크 패드 분석하기
 
-브레이크 패드 합성 데이터의 분석을 Codex CLI에 두 번 요청했습니다. 첫 응답에서 받은 코드를 Python으로 실행하고, 그 결과를 후속 프롬프트에 넣었습니다. 노트북에 **실제 프롬프트 → 코드 실행 → 그래프와 수치 → Codex 해석 → 독립 검산**이 저장되어 있습니다.
+1. Codex가 처음이라면 [10분 입문 튜토리얼](../docs/CODEX_QUICKSTART.md)의 첫 요청부터 따라 해 보세요.
+2. [입문 Jupyter 노트북](1_codex_brake_pad_walkthrough.ipynb)을 열고 위에서부터 **Shift+Enter**로 실행합니다. 합성 CSV를 확인하고, 평균 마모량과 관측 범위 밖 추정의 의미를 살펴봅니다. GitHub 미리보기에서도 실행 결과를 읽을 수 있습니다.
+3. 같은 데이터로 직접 요청을 이어가려면 [단계별 Codex 실습](../docs/AGENT_PRACTICE.md)을 엽니다.
 
-[결과가 저장된 Jupyter 노트북 열기](1_codex_brake_pad_walkthrough.ipynb)
+## 실제 Codex 실행 기록 · 선택 읽기
+
+브레이크 패드 합성 데이터 분석을 실제로 Codex CLI에 두 번 요청했습니다. 첫 응답에서 받은 코드를 Python으로 실행한 뒤 그 결과를 후속 요청에 넣었습니다. 아래 파일에서 당시 입력과 응답, 실행 결과를 확인할 수 있습니다.
 
 | 파일 | 볼 수 있는 내용 |
 | --- | --- |
@@ -12,5 +16,3 @@
 | [analysis.py](analysis.py) | 첫 Codex 응답에서 저장한 스크립트 |
 | [metrics.json](metrics.json) · [regression.png](regression.png) | 실행에서 생성된 수치와 그림 |
 | [followup_prompt.txt](followup_prompt.txt) · [followup_response.md](followup_response.md) | 실제 수치를 담은 후속 요청과 Codex의 해석 |
-
-단계별 요청과 일괄 요청은 [Codex 실습 안내](../docs/AGENT_PRACTICE.md)에서 이어갈 수 있습니다.
