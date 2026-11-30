@@ -3,7 +3,7 @@
 ## 바로 시작
 
 1. GitHub에서 **Code → Download ZIP**을 누르고 압축을 풉니다.
-2. [Python 첫 실습](Practice/1_python_basics.ipynb)을 JupyterLab 또는 VS Code에서 엽니다. 수업용 Python 커널을 선택하고 **Shift+Enter**로 위에서부터 실행하세요.
+2. 파이썬이 처음이면 [0번 입문 튜토리얼](Practice/README.md#0번-파이썬-입문)부터 시작하세요. JupyterLab 또는 VS Code에서 Python 커널을 선택하고 **Shift+Enter**로 셀을 실행합니다.
 3. [Codex 데이터 분석 실습](docs/CODEX_QUICKSTART.md)에서 주행거리별 마모량을 비교하고 구간을 바꿔 결과를 검산합니다.
 
 ## 실습 목록
@@ -14,7 +14,7 @@
 | [2. NumPy·Pandas](Practice/2_numpy_pandas.ipynb) | [5. 회귀선](Practice/5_brake_pad_ols.ipynb) · [6. 잔차](Practice/6_brake_pad_diagnostics.ipynb) |
 | [3. 시각화·관리도](Practice/3_visualization_spc.ipynb) | [7. 마모 한계](Practice/7_brake_pad_intervals.ipynb) |
 
-실습 후에는 [같은 번호의 해설](Solution/)을 확인하세요.
+0번 튜토리얼은 문제 바로 아래에 정답이 있습니다. 1–7번은 실습 후 [같은 번호의 해설](Solution/)을 확인하세요.
 
 [Codex 첫 노트북](codex-run-example/1_codex_brake_pad_walkthrough.ipynb) · [Codex 심화](docs/AGENT_PRACTICE.md) · [보고서 양식](docs/REPORT_TEMPLATE.md) · [강의 진행표](docs/INSTRUCTOR.md)
 
