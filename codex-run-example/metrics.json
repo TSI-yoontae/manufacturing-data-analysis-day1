@@ -1,0 +1,22 @@
+{
+  "data_rows": 130,
+  "data_columns": 2,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "observed_mileage_min_km": 3406.0,
+  "observed_mileage_max_km": 29910.0,
+  "pearson_r": 0.9326629028706347,
+  "train_rows": 104,
+  "test_rows": 26,
+  "random_state": 1234,
+  "intercept_mm": 0.31478375726821994,
+  "slope_mm_per_km": 0.00017190410782003023,
+  "wear_per_10000_km_mm": 1.7190410782003023,
+  "train_r2": 0.8841106930807787,
+  "test_mae_mm": 0.38031692069210116,
+  "test_rmse_mm": 0.501892967549325,
+  "test_baseline_rmse_mm": 1.068154757419924,
+  "threshold_mm": 7.0,
+  "mean_threshold_km": 38889.21752661468,
+  "mean_threshold_is_extrapolation": true
+}

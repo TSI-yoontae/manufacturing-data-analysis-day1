@@ -2,14 +2,16 @@
 
 같은 CSV와 같은 분할로 직접 계산한 숫자가 AI가 만든 보고서에서도 재현되는지 확인합니다. 한 단계씩 확인하는 방법과 문서를 먼저 설계해 일괄 실행하는 방법을 실습합니다.
 
-수업용 Codex에서 저장소 폴더를 작업 폴더로 여세요. 학생이 얻은 숫자는 [04–07 실습](04_brake_pad_eda.ipynb)과 [보고서 양식](REPORT_TEMPLATE.md)을 기준으로 확인합니다.
+수업용 Codex에서 저장소 폴더를 작업 폴더로 여세요. 학생이 얻은 숫자는 [04–07 실습](../Practice/04_brake_pad_eda.ipynb)과 [보고서 양식](REPORT_TEMPLATE.md)을 기준으로 확인합니다.
+
+[실제 Codex 실행 예제](../codex-run-example/)를 열면 앞서 보낸 요청, 생성 코드, 계산 결과와 검산을 순서대로 볼 수 있습니다.
 
 ## A. 한 단계씩 요청하기
 
 첫 요청에 아래 공통 조건과 1단계 문장을 함께 붙여 넣으세요. 결과가 나오면 표의 확인 항목을 살펴본 뒤, 같은 대화에서 다음 단계 문장을 보내세요.
 
 ```text
-제조 데이터분석 입문 수업입니다. 이 작업 폴더의 brake_pad_wear.csv는 교육용 합성 데이터입니다.
+제조 데이터분석 입문 수업입니다. 이 작업 폴더의 data/brake_pad_wear.csv는 교육용 합성 데이터입니다.
 입력 열은 mileage_km(km)와 cumulative_wear_mm(mm)입니다. CSV는 읽기 전용으로 사용하세요.
 학습 80%, 평가 20%, random_state=1234로 분리하고 절편이 있는 OLS를 적용하세요.
 교육용 마모 한계는 7.0 mm입니다. 다음에 요청한 단계의 파일을 agent-work/step/에 작성하고
@@ -43,7 +45,7 @@ agent-work/one-stop/AGENTS.md에 수업용 분석 규칙을 작성해 주세요.
 ### 2. 참조 지식과 분석 조건 정리하기
 
 ```text
-agent-work/one-stop/AGENTS.md를 따르고, brake_pad_wear.csv의 열과 범위를 직접 확인하세요.
+agent-work/one-stop/AGENTS.md를 따르고, data/brake_pad_wear.csv의 열과 범위를 직접 확인하세요.
 agent-work/one-stop/References.md에 데이터 의미, OLS와 Test 오차, 잔차 진단,
 평균 신뢰구간과 개별 예측구간의 차이, 7.0 mm 한계와 외삽을 기록해 주세요.
 관측값과 실습에서 정한 가정이 구별되도록 각 문장에 근거를 적어 주세요.
@@ -66,7 +68,7 @@ Train/Test는 80/20, 시드는 1234, 교육용 마모 한계는 7.0 mm로 고정
 agent-work/one-stop/의 계획과 참조자료로 Task-Prompts.md를 작성해 주세요.
 TASK-ALL과 단계별 과업을 만들고, 각 과업에 입력·산출물·검수 방법을 넣어 주세요.
 analysis.py, figures/, report.md를 모두 agent-work/one-stop/ 아래에 작성하도록 명시해 주세요.
-보고서는 REPORT_TEMPLATE.md를 참고하고, 코드의 재실행 명령과 결과 확인 방법을 담으세요.
+보고서는 docs/REPORT_TEMPLATE.md를 참고하고, 코드의 재실행 명령과 결과 확인 방법을 담으세요.
 ```
 
 지시서가 준비되면 아래 문장을 보냅니다.
