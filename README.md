@@ -20,4 +20,4 @@
 
 ## 추가 프로젝트
 
-[의류 공장 생산성 실습](project/1_garment_productivity_project.ipynb)에서 Codex와 함께 부서별 평균 생산성과 목표 달성률을 비교합니다. [데이터와 출처](project/)
+[의류 공장 생산성 실습](project/1_garment_productivity_project.ipynb)에서 Codex와 함께 부서별 생산성을 비교합니다. [project 폴더](project/)에는 학생이 직접 분석할 설비 고장과 철강 공장 전력 사용량 데이터도 있습니다.
