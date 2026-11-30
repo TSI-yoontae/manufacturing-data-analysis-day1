@@ -17,3 +17,7 @@
 실습 후에는 [같은 번호의 해설](Solution/)을 확인하세요.
 
 [Codex 첫 노트북](codex-run-example/1_codex_brake_pad_walkthrough.ipynb) · [Codex 심화](docs/AGENT_PRACTICE.md) · [보고서 양식](docs/REPORT_TEMPLATE.md) · [강의 진행표](docs/INSTRUCTOR.md)
+
+## 추가 프로젝트
+
+[의류 공장 생산성 실습](project/1_garment_productivity_project.ipynb)에서 Codex와 함께 부서별 평균 생산성과 목표 달성률을 비교합니다. [데이터와 출처](project/)
