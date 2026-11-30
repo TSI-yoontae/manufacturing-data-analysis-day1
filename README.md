@@ -4,7 +4,7 @@
 
 ## 첫 실습 시작
 
-1. 저장소에서 **Code → Download ZIP**을 누르고 압축을 풉니다. 폴더 전체를 JupyterLab 또는 VS Code에서 엽니다.
+1. 저장소에서 **Code → Download ZIP**을 누르고 압축을 풉니다. JupyterLab에서는 저장소 전체를, VS Code에서는 실행할 노트북이 있는 폴더(예: `Practice`)를 엽니다.
 2. [1. Python으로 합격 판정하기](Practice/1_python_basics.ipynb)를 열고 수업용 Python 커널을 선택합니다. 첫 코드 셀에서 **Shift+Enter**를 누릅니다.
 3. 예제 다음의 `TODO` 셀에 코드를 작성합니다. 같은 번호의 [해설 노트북](Solution/1_python_basics_solution.ipynb)을 열면 풀이와 이미 실행된 출력이 보입니다.
 
@@ -30,7 +30,7 @@
 | [6. 잔차 진단](Practice/6_brake_pad_diagnostics.ipynb) | 잔차 그림에서 추가로 점검할 관측 찾기 |
 | [7. 마모 한계 도달](Practice/7_brake_pad_intervals.ipynb) | 평균 신뢰구간과 개별 예측구간을 읽고 교점과 외삽 확인 |
 
-각 노트북을 새 커널에서 실행할 수 있습니다. 1–3은 노트북에서 공정용 모의값을 만들고, 4–7은 [합성 CSV](data/brake_pad_wear.csv)의 130행을 사용합니다. 실습을 실행해 생긴 파일은 저장소의 `results/`에서 확인합니다.
+각 노트북을 새 커널에서 실행할 수 있습니다. 1–3은 노트북에서 공정용 모의값을 만들고, 4–7은 [합성 CSV](data/brake_pad_wear.csv)의 130행을 사용합니다. 표와 그래프는 노트북 셀의 출력에서 봅니다. 2번 실습에서 직접 만드는 `process_table.csv`와 `process_table.xlsx`는 노트북을 실행한 폴더에 생깁니다.
 
 ## Markdown 문서 써 보기
 
@@ -54,4 +54,4 @@ GitHub에서는 파일을 클릭하면 문서가 읽기 화면으로 열립니�
 
 이 CSV의 결측과 완전 중복은 각각 0건입니다. **7.0 mm**는 실습에서 정한 마모 한계입니다. 실제 차량에서는 차종·부품별 공식 규격과 실측 두께를 사용합니다.
 
-변수 이름 오류가 나면 위에서부터 실행하세요. CSV 읽기 오류가 나면 저장소 폴더 전체를 열었는지, 모듈 오류가 나면 수업용 Python 커널을 선택했는지 확인하세요.
+변수 이름 오류가 나면 위에서부터 실행하세요. CSV 읽기에는 노트북 폴더를 기준으로 `../data/brake_pad_wear.csv`를 사용합니다. 파일을 찾을 수 없으면 노트북이 있는 폴더에서 열었는지 확인하세요. 모듈 오류가 나면 수업용 Python 커널을 선택했는지 확인하세요.
